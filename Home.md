@@ -1,14 +1,15 @@
 Welcome to the PatsMTBU wiki!
 
-# Objective
+## Objective
 Project to design & develop an automated suspension adjustment system for Pat's Mountain Bike.  
 
-# Requirements
+## Requirements
 < Pat to fill out >
 
-# Phases
-## Phase 0 - Data Collection
+## Phases
+### Phase 0 - Data Collection
+* Objective: Collect Accelerometer readings tied to the ride to understand reading patterns for a ride to identify positioning of the bike for a Climb, a Decent, & a Level ride.  Readings should be tied location & time.  Readings should taken at the finest level of granularity supported - at least per second.
+* Solution: Adafruit Circuit Playground Bluefruit ALPHA board 
 
 
-
-# NOTES & LEARNINGS
+## NOTES & LEARNINGS
