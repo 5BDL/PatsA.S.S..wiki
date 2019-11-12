@@ -12,6 +12,7 @@ Project to design & develop an automated suspension adjustment system for Pat's 
 * Solution: Adafruit Circuit Playground Bluefruit ALPHA board with housing for mounting.  Data logging will be pushed to Adafruit.IO. 
 
 ![](https://github.com/5BDL/PatsA.S.S./blob/master/JotNot_11-11-2019%20(2).pdf)
+
  
 
 ## NOTES & LEARNINGS
