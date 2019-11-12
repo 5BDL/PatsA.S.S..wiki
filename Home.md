@@ -11,6 +11,7 @@ Project to design & develop an automated suspension adjustment system for Pat's 
 * Objective: Collect Accelerometer readings tied to the ride to understand reading patterns for a ride to identify positioning of the bike for a Climb, a Decent, & a Level ride.  Readings should be tied location & time.  Readings should taken at the finest level of granularity supported - at least per second.
 * Solution: Adafruit Circuit Playground Bluefruit ALPHA board with housing for mounting.  Data logging will be pushed to Adafruit.IO. 
 
+![](https://github.com/5BDL/PatsA.S.S./blob/master/JotNot_11-11-2019%20(2).pdf)
  
 
 ## NOTES & LEARNINGS
