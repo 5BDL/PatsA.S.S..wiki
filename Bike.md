@@ -1,0 +1,1 @@
+![Bronson](https://p.vitalmtb.com/photos/products/12423/photos/12072/s1600_Santa_Cruz_Bronson_grey.jpg?1371715599)
