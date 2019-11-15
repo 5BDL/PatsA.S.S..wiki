@@ -1,7 +1,10 @@
 Welcome to the PatsMTBU wiki!
 
 ## Objective
-Project to design & develop an automated suspension adjustment system for Pat's Mountain Bike.  
+Project to design & develop an automated suspension adjustment system for Pat's Mountain Bike.
+
+## Inspiration
+Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m=bike&id=524).
 
 ## Requirements
 < Pat to fill out >
