@@ -16,6 +16,14 @@ Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m
 
 ![](https://github.com/5BDL/PatsA.S.S./blob/master/JotNot_11-11-2019%20(2).pdf)
 
- 
+
+## Setup
+### Circuit Playground Express Bluefruit 
+* Download latest UF2 https://circuitpython.org/board/circuitplayground_bluefruit/
+* Follow instructions to update board - https://learn.adafruit.com/adafruit-circuit-playground-bluefruit/circuitpython
+* Download Lib.ZIP
+* Copy Libraries to /lib directory for board
+* Copy code.py to board root
+* MU Editor to view Board Serial console
 
 ## NOTES & LEARNINGS
