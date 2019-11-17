@@ -31,3 +31,4 @@ Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m
 * Definitely an Alpha software set, bluefruit connect supports a set of packets sent from the phone to the board - location, accelerometer, quaternion, gyro, magnetometer & has 2 set controller modules - color picker, control pad
 * Leveraging location packet - latitude, longitude, & altitude, but running into a checksum issue after 4 packets received by board.  OI: May need to consider shifting to data logging board to SD card
 * https://learn.adafruit.com/bluefruit-le-connect?view=all 
+* https://learn.adafruit.com/crack-the-code/sending-and-receiving-data-with-arduino
