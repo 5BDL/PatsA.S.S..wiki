@@ -33,3 +33,4 @@ Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m
 * https://learn.adafruit.com/bluefruit-le-connect?view=all 
 * https://learn.adafruit.com/crack-the-code/sending-and-receiving-data-with-arduino
 * Struggling with the BLE write function & datatype requirements to pass properly.  Instead, we will process the accelerometer data & provide a value...will start with X
+* https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/power-management - Battery check example
