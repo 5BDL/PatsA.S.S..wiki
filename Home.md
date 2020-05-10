@@ -27,6 +27,9 @@ Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m
 * MU Editor to view Board Serial console
 
 ## NOTES & LEARNINGS
+### 5/10/20 Chip Observations
+* After building on the chip for a separate project, we can use 3 or 4 of the sensor outputs to create a better model for tilt & the dynamics of riding (Euler, Gravity, Linear Acceleration, & Quaternion) - potentially the Gyro as well.
+
 ### Circuit Playground Express Bluefruit
 * Definitely an Alpha software set, bluefruit connect supports a set of packets sent from the phone to the board - location, accelerometer, quaternion, gyro, magnetometer & has 2 set controller modules - color picker, control pad
 * Leveraging location packet - latitude, longitude, & altitude, but running into a checksum issue after 4 packets received by board.  OI: May need to consider shifting to data logging board to SD card
