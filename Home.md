@@ -28,7 +28,8 @@ Pat doesn't want to pay $300 for [this](https://www.ridefox.com/fox17/help.php?m
 
 ## NOTES & LEARNINGS
 ### 5/10/20 Chip Observations
-* After building on the chip for a separate project, we can use 3 or 4 of the sensor outputs to create a better model for tilt & the dynamics of riding (Euler, Gravity, Linear Acceleration, & Quaternion) - potentially the Gyro as well.
+* After building on the chip for a separate project, we can use 3 or 4 of the sensor outputs to create a better model for tilt & the dynamics of riding (Euler, Gravity, Linear Acceleration, & Quaternion) - potentially the Gyro as well.  
+* We should consider performing a test with video + sensor sync step-by-step & positional analysis.
 
 ### Circuit Playground Express Bluefruit
 * Definitely an Alpha software set, bluefruit connect supports a set of packets sent from the phone to the board - location, accelerometer, quaternion, gyro, magnetometer & has 2 set controller modules - color picker, control pad
